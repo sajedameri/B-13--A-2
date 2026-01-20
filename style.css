@@ -285,6 +285,12 @@ line-height: 24px;
 letter-spacing: 0%
 
 }
+.meet-icon{
+  display: flex;
+  gap: 10px;
+  margin-top: 20p;
+
+}
 /* footer style */
 .footer-contenar{
   max-width: 1600px;
@@ -303,6 +309,7 @@ flex-direction: column;
 }
 .footer-item-2{
   display: flex;
+  padding-bottom: 20px;
 }
 .footer-tittle{
   font-size: 45px;
