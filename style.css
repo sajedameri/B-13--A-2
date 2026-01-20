@@ -294,7 +294,7 @@ letter-spacing: 0%
    display: flex;
   justify-content: center;
   align-items: center;
-
+flex-direction: column;
 }
 .footer-item{
   display: flex;
@@ -303,6 +303,11 @@ letter-spacing: 0%
 }
 .footer-item-2{
   display: flex;
+}
+.footer-tittle{
+  font-size: 45px;
+  font-weight: 900;
+  padding-bottom: 50px;
 }
 
 
